@@ -1,0 +1,154 @@
+body {
+  background-color: rgb(7, 8, 52);
+}
+
+* {
+  font-family: "Open Sans", sans-serif;
+  max-width: 100%;
+  max-height: 100%;
+  user-select: none;
+}
+
+#bg {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(
+    circle at var(--x) var(--y),
+    rgba(16, 0, 158, 0.25),
+    #090820 70%
+  );
+  transition: background 0.05s;
+  z-index: -1;
+}
+
+nav {
+  background-color: rgb(1, 2, 23);
+  padding: 0.5rem;
+  border-radius: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 720;
+}
+
+.maison_logo {
+  width: 3.4rem;
+  height: 3.4rem;
+  background: none;
+  padding: 0rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.input_nav {
+  text-decoration: none;
+  color: rgb(205, 209, 255);
+  font-size: 1.5rem;
+  margin-left: 0.4rem;
+  margin-right: 0.4rem;
+  padding: 0.4rem;
+  transition: all 0.3s;
+}
+
+.input_nav:hover {
+  background-color: rgba(12, 14, 81, 0.516);
+  border-color: #3c00ff;
+  box-shadow: 0 0 20px #3c00ffbb;
+  border-radius: 0.5rem;
+}
+
+main {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: default;
+}
+
+.p {
+  font-weight: 600;
+  font-size: 1.4rem;
+}
+
+.p2 {
+  font-weight: 550;
+  font-size: 1rem;
+}
+
+.texte {
+  border: #ffffff 0.1rem solid;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin: 1rem;
+  width: 50rem;
+}
+
+.droits_auteur {
+  max-width: 90rem;
+  width: 90%;
+  margin: 3.75rem auto;
+  padding: 1rem;
+  border: 0.125rem dashed rgba(255, 255, 255, 0.6);
+  border-radius: 0.75rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  line-height: 1.4;
+  transition: 0.3s;
+  display: none;
+}
+
+.droits_auteur:hover {
+  border-color: #004cff;
+  box-shadow: 0 0 15px #0d00ffb0;
+  transform: scale(1.005);
+}
+
+.afficher_droits_auteur {
+  opacity: 0.6;
+  text-align: center;
+  box-shadow: #2b00ff 0 0 10px;
+  width: 20%;
+  padding: 0.4rem;
+  margin-top: 5rem;
+  border-radius: 0.5rem;
+  background-color: rgba(58, 50, 205, 0.724);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.afficher_droits_auteur:hover {
+  opacity: 1;
+  box-shadow: #2b00ff93 0 0 20px;
+  transform: scale(1.05);
+}
+
+.afficher_droits_auteur:active {
+  transform: scale(0.95);
+}
+
+.legifrance {
+  color: rgb(123, 0, 255);
+  font-size: 1rem;
+  text-decoration-line: none;
+  font-style: italic;
+}
+
+.legifrance:hover {
+  color: #bb00ff;
+  text-decoration-line: underline;
+  transform: scale(1.5);
+}
+
+.a {
+  color: rgb(0, 191, 255);
+  font-size: 1.7rem;
+  text-decoration-line: none;
+  font-style: italic;
+  transition: 0.3s;
+}
+
+.a:hover {
+  text-decoration-line: underline;
+}
